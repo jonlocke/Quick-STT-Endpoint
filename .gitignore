@@ -34,6 +34,7 @@ ggml-metal-embed.metal.tmp
 /quantize
 /server
 /lsp
+dist/*
 
 arm_neon.h
 sync.sh
@@ -48,6 +49,7 @@ examples/whisper.objc/whisper.objc.xcodeproj/project.xcworkspace/xcuserdata
 
 extra/bench-gg.txt
 
+models/ggml-base.en.bin
 models/*.mlmodel
 models/*.mlmodelc
 models/*.mlpackage
